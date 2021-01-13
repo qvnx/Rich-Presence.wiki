@@ -32,7 +32,7 @@
 	- Keep note of the name, as it's important later on
 
 ## 3. Configuring
-<img src="https://ur.red-panda.red/piJbsPHWJ" width="370px" align="right">
+<img src="https://ur.red-panda.red/piJbsPHWJ" width="225px" align="right">
 
 - Navigate back to **General Information**, and then copy your **Client ID**
 - Open up `config.json`, and navigate to **clientID** and paste it in the quotations
