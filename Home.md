@@ -1,1 +1,2 @@
-Welcome to the Rich-Presence wiki!
+# Made by Qynx#2077
+<33333
