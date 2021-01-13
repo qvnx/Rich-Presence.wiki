@@ -1,0 +1,1 @@
+[Project](https://github.com/xQynx/Rich-Presence) • [Installation](https://github.com/xQynx/Rich-Presence/wiki/Installation)
