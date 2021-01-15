@@ -1,9 +1,13 @@
+## **This installation thread is `OUT OF DATE`, will be updated soon**
 
 <h3 align="center"><img src="https://ur.red-panda.red/XyuGzz4-Z.svg" width="350px"></h3
 
 #### Recommended OS
-- Windows
+- **Windows**
 	- Windows 7 +
+- **MacOS** (unsure, might need a few work-arounds)
+	- El Capitan +
+- **Linux** (unsure, might need a few work-arounds)
 
 #### Downloads
 - Text Editor
