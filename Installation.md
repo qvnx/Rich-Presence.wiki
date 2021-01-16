@@ -54,5 +54,7 @@
 - Finally, type `node index.js` and the presence should boot right up
 
 ## Notes
-- Closing the terminal will end the rich presence
+- Closing the terminal will end the presence
 - Changing anything in the config will require a restart (just terminate the script and start it back up)
+- Clicking your own profile buttons won't redirect you
+    - Undisclosed why this happens
