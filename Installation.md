@@ -2,8 +2,8 @@
 
 <h3 align="center"><img src="https://ur.red-panda.red/XyuGzz4-Z.svg" width="350px"></h3
 
-#### Recommended OS
-- **Windows**
+#### Recommended OS Versions
+- **Windows** [Currently 100% Supported]
 	- Windows 7 +
 - **MacOS** (unsure, might need a few work-arounds)
 	- El Capitan +
