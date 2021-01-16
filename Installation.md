@@ -54,5 +54,5 @@
 - Finally, type `node index.js` and the presence should boot right up
 
 ## Notes
-- If you close the prompt, your status will also terminate.
-- If you update any image, kill the current node `index.js`, and then start it again.
+- Closing the terminal will end the rich presence
+- Changing anything in the config will require a restart (just terminate the script and start it back up)
