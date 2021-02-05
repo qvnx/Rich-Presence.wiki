@@ -53,9 +53,11 @@ If you don't want to use a config, e.g <kbd>SmallImage</kbd>, then just put what
 - Open up a terminal in the directory via:
 
 #### Windows
+- [Shift + Right-Click]
 <img src="https://ur.red-panda.red/Tv2fcC9oL" width="250px" align="center">
 
 #### MacOS
+- Learn how to enable the feature [here](https://lifehacker.com/launch-an-os-x-terminal-window-from-a-specific-folder-1466745514)!
 <img src="https://ur.red-panda.red/jWBUqVE6J" width="250px" align="center">
 
 - Finally, type `node index.js` and the presence should boot right up!
