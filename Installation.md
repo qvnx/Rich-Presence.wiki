@@ -17,7 +17,7 @@
 ## 1. Creating an Application
 <img src="https://ur.red-panda.red/s47riCK4R" width="440px" align="right">
 
-- Head over to the [Developer Portal](https://discord.com/developers/applications) and click **New Application**
+- Head over to the [Developer Portal](https://discord.com/developers/applications) and click **New Application**.
 
 - Under **NAME***, name it to anything you'd like, and then click **Create**.
 	- Note that this will be the app's public name
@@ -25,10 +25,10 @@
 ## 2. Adding Attachments
 <img src="https://ur.red-panda.red/eIDLxNCly" width="320px" align="right">
 
-- Click **Rich Presence** and it should take you straight to **Art Assets**
-	-	Make sure you don't get lost, as long as you follow the steps in this order, you should be great
+- Click **Rich Presence** and it should take you straight to **Art Assets**.
+	-	Make sure you don't get lost, as long as you follow the steps in this order, you should be great! c:
 
-- Don't pay any attention to the **Cover Image**, as that won't have any effect. We wanna look for the **Rich Presence Assets** section
+- Don't pay any attention to the **Cover Image**, as that won't have any effect. We wanna look for the **Rich Presence Assets** section.
 <img src="https://ur.red-panda.red/od8vedHwK" width="420px" align="right">
 
 - Click **Add Image(s)** and attach an image, name it whatever you'd like, and save.
